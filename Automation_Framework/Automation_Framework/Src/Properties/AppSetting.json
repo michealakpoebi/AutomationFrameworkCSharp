@@ -1,0 +1,25 @@
+{
+  "MyConfig": {
+    "BaseURL": "https://reqres.in/",
+    "authUrl": "https://reqres.in/Connect",
+    "clientId": "####",
+    "clientSecret": "#####",
+    "browser": "Chrome",
+    "environment": "local",
+    "fromEmail": "@@@@",
+    "toEmail": "@@@@"
+  },
+  "MyApiConfig": {
+    "BaseURL": "https://reqres.in/",
+    "authUrl": "https://reqres.in/Connect",
+    "clientId": "####",
+    "clientSecret": "#####",
+    "browser": "Chrome",
+    "fromEmail": "@@@@",
+    "toEmail": "@@@@"
+  },
+  "myDatabaseConnection": {
+    "databaseName": "ProcessLog",
+    "dataSource": "@@@"
+  }
+}

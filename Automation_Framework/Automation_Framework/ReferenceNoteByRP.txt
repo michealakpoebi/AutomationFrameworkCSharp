@@ -1,0 +1,21 @@
+Automation with Extent Report: 
+https://github.com/BakkappaN/SpecFlowBDDAutomationFramework/tree/main 
+
+---------------------------------------------
+So for those who employ SpecFlow and Selenium to test their web based application and want the report formatted in an HTML format
+
+Navigate to ..\Projects[project name]..\bin\Debug
+run MSTEST to generate a .trx file
+
+mstest /testcontainer:[projectname].dll /ResultsFile:TestResult.trx
+
+lastly from ..[project name]\packages\SpecFlow.[version number]\tools, run the SpecFlow command line tool to grab the .trx file and generate the report.
+
+specflow.exe mstestexecutionreport "C:\Users\blah\Documents\Visual Studio 2015\Projects\MyProject\MyProject\MyProject.csproj" /out:MyResult.html /testresult:TestResult.trx
+
+View file and celebrate
+
+---------------------------------------------
+
+
+
